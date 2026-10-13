@@ -503,7 +503,7 @@
   // ---- storage layer (Sheets -> window.storage -> localStorage) ----
   const SHEET_URL_KEY = 'life_idiom_sheet_url';
   // 우리 반 구글 시트에 이미 연결되어 있습니다. 학생들은 따로 설정하지 않아도 바로 사용할 수 있어요.
-  const DEFAULT_SHEET_URL = 'https://script.google.com/macros/s/AKfycbxc5xJqDY4h23xHYal67t2u7U-uvZllmIqteBGsV7lf3NcSNEK4Vh6ti-2a3iN2vCMLLA/exec';
+  const DEFAULT_SHEET_URL = 'https://script.google.com/macros/s/AKfycbyCpCNLw1P3-34exIDo5LrE7_vqXsbGYLDsKvK2ZdBlNZ2g86qkJnd2jqCrU4hdViHiLA/exec';
   function getSheetUrl(){
     try{ return (window.localStorage.getItem(SHEET_URL_KEY) || '').trim() || DEFAULT_SHEET_URL; }
     catch(e){ return DEFAULT_SHEET_URL; }
