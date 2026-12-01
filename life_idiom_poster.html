@@ -771,8 +771,8 @@
 
   // ---- gallery ----
   function escapeHtml(str){
-    if(!str) return '';
-    return str.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    if(str === null || str === undefined || str === '') return '';
+    return String(str).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
 
   async function loadGallery(){
