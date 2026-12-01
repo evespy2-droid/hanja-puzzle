@@ -790,7 +790,8 @@
       $('galleryCount').textContent = records.length + '개';
       renderGallery(records);
     } catch(err){
-      area.innerHTML = '<div class="empty-state">불러오지 못했어요. 새로고침을 눌러 다시 시도해주세요.</div>';
+      const detail = escapeHtml(String((err && err.message) || err));
+      area.innerHTML = '<div class="empty-state">불러오지 못했어요. 새로고침을 눌러 다시 시도해주세요.<br><small style="color:#c94f4f; word-break:break-all;">(오류 내용: ' + detail + ')</small></div>';
       $('galleryCount').textContent = '오류';
     }
   }
